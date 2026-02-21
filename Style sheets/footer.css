@@ -1,0 +1,7 @@
+/* --------- Footer section ----------- */
+.footer{
+    grid-row:9;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid balck;
+}

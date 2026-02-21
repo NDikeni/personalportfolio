@@ -1,0 +1,18 @@
+/* https://www.svgrepo.com/collection/minimal-ui-icons/23 */
+.body{
+    background-color: white;
+    font-family: monospace;
+    display: grid;
+    grid-template-rows: 1fr 3fr 2fr 2fr 2fr 2fr 2fr 2fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    justify-items: stretch;
+}
+
+/* --------- Multiple sections --------- */
+.hero,
+.section{
+    max-width: 1000px;
+    padding: 20px;
+    margin: auto;
+}
+

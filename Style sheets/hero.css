@@ -1,0 +1,36 @@
+/* ---------Hero section ----------- */
+.hero{
+    grid-row: 2;
+}
+
+.First-line{
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.First-line h2,.First-line img{
+    background-color: green;
+    align-items: stretch;
+ 
+}
+
+.hero-image {
+    height: 75px;
+    border-radius: 16px;
+    border: 2px solid;
+    object-fit:cover;
+    grid-column-start: 3;
+}
+
+.hi{
+    grid-column-start: 1;
+    grid-column-end: span 3;
+    align-items: stretch;
+}
+
+.Nisema{
+    grid-column-start: 3;
+    grid-column-end: span 4;
+}
+

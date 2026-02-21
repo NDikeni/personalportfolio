@@ -1,0 +1,111 @@
+/* #Add a dot before for classes*/
+.navbar{
+    padding: 15px;
+    border-bottom: 2px solid black;
+    /* Display adds all the elements on a single line */
+    display: flex;
+    /* Adds a space between elements */
+    justify-content: space-between;
+
+}
+
+/* nav-links affects the container */
+.nav-links{
+   list-style-type: none;
+    display: flex;
+    gap: 16px;
+}
+
+/* nav-links affects the individual links */
+/* a is refering each element labeled a within nav-links */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    padding: 8px 12px; 
+    /* 1st for top and bottom, 2nd for top and bottom */
+}
+
+.nav-links a:hover{
+    background-color: rgb(104, 104, 104);
+    border-radius: 4px
+}
+
+.hero-image img{
+    width: 340px;
+    height: 300px;
+    border-radius: 16px;
+    border: 2px solid;
+    object-fit:cover;
+}
+
+.card-container{
+    display: flex;
+    gap: 16px
+}
+
+.card{
+    border: 1px solid black;
+    border-radius: 14px;
+    padding: 16px;
+    background-color:darkgrey;
+}
+
+.favorites-grid{
+    display: flex;
+    gap: 20px;
+}
+
+.favorite-item{
+    border-radius: 10px;
+    border: 14px solid black
+    padding: 16px;
+    background-color: grey;
+
+}
+
+.favorites-grid img{
+    height: 200px;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color:papayawhip;
+    object-fit: cover;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.contact-form input,
+.contact-form text-area {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 16px;
+    font-size: 14px;
+}
+
+.contact-form button{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 15px;
+
+}
+
+.footer{
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid balck;
+}
+
+.hero,
+.section{
+    max-width: 1000px;
+    padding: 20px;
+    margin: auto;
+}
+
+/* # is for the identity attribute */
+
+#about

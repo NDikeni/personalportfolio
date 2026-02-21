@@ -1,0 +1,22 @@
+/* --------- Contact form section ----------- */
+.contact-form{
+    grid-row: 8;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.contact-form input,
+.contact-form text-area {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 16px;
+    font-size: 14px;
+}
+
+.contact-form button{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 15px;
+
+}

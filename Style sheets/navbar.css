@@ -1,0 +1,42 @@
+/* --------- Navbar section ----------- */
+.navbar{
+    grid-row: 1;
+    padding: 15px;
+    /* Display adds all the elements on a single line */
+    display: flex;
+    /* Adds a space between elements */
+    justify-content: space-between;
+    padding-right: 50px;
+    padding-left: 50px;
+
+}
+
+.navbar h1{
+    justify-content: middle;
+    font-family: monospace;
+
+}
+/* nav-links affects the container */
+.nav-links{
+   list-style-type: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links img{
+    width: 35px;
+    height: 35px;
+}
+/* nav-links affects the individual links */
+/* a is refering each element labeled a within nav-links */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    padding: 8px 12px; 
+    /* 1st for top and bottom, 2nd for top and bottom */
+}
+
+.nav-links a:hover{
+    background-color: rgb(104, 104, 104);
+    border-radius: 4px;
+}
