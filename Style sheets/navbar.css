@@ -1,6 +1,7 @@
 /* --------- Navbar section ----------- */
 .navbar{
-    grid-row: 1;
+    grid-row: span 1;
+    grid-column: span 5;
     padding: 15px;
     /* Display adds all the elements on a single line */
     display: flex;
